@@ -20,6 +20,27 @@ import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
 import os
+@objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class FlexSplitPaymentButtonView : UIKit.UIControl {
+  @_Concurrency.MainActor @preconcurrency public init(config: FlexCheckout.SplitPaymentButtonConfig)
+  @_Concurrency.MainActor @preconcurrency @objc override final public func didMoveToWindow()
+  @_Concurrency.MainActor @preconcurrency @objc override final public var intrinsicContentSize: CoreFoundation.CGSize {
+    @objc get
+  }
+  @_Concurrency.MainActor @preconcurrency @objc override final public func layoutSubviews()
+  @objc deinit
+}
+@available(iOS 13, *)
+@_Concurrency.MainActor @preconcurrency public struct FlexSplitPaymentButton : SwiftUI.UIViewRepresentable {
+  @_Concurrency.MainActor @preconcurrency public init(config: FlexCheckout.SplitPaymentButtonConfig)
+  @_Concurrency.MainActor @preconcurrency public func makeUIView(context: FlexCheckout.FlexSplitPaymentButton.Context) -> FlexCheckout.FlexSplitPaymentButtonView
+  @_Concurrency.MainActor @preconcurrency public func updateUIView(_ uiView: FlexCheckout.FlexSplitPaymentButtonView, context: FlexCheckout.FlexSplitPaymentButton.Context)
+  @available(iOS 13, *)
+  public typealias Body = Swift.Never
+  @available(iOS 13, *)
+  public typealias Coordinator = Swift.Void
+  @available(iOS 13, *)
+  public typealias UIViewType = FlexCheckout.FlexSplitPaymentButtonView
+}
 @objc @_hasMissingDesignatedInitializers @_Concurrency.MainActor @preconcurrency final public class FlexSplitRentButtonView : UIKit.UIControl {
   @_Concurrency.MainActor @preconcurrency public init(config: FlexCheckout.SplitRentButtonConfig)
   @_Concurrency.MainActor @preconcurrency @objc override final public func didMoveToWindow()
@@ -80,11 +101,12 @@ import os
 }
 public struct CheckoutConfig {
   public let interstitial: Swift.Bool
-  public let onClose: () -> Swift.Void
-  public let onError: (Swift.String) -> Swift.Void
+  public let onClose: (FlexCheckout.ProductType) -> Swift.Void
+  public let onError: (Swift.String, FlexCheckout.ProductType) -> Swift.Void
   public let onEvent: (FlexCheckout.ModalEvent) -> Swift.Void
-  public let onOpen: () -> Swift.Void
-  public init(interstitial: Swift.Bool = true, onClose: @escaping () -> Swift.Void = {}, onError: @escaping (Swift.String) -> Swift.Void = { _ in }, onEvent: @escaping (FlexCheckout.ModalEvent) -> Swift.Void = { _ in }, onOpen: @escaping () -> Swift.Void = {})
+  public let onOpen: (FlexCheckout.ProductType) -> Swift.Void
+  public init(interstitial: Swift.Bool = true, onClose: @escaping (FlexCheckout.ProductType) -> Swift.Void = { _ in }, onError: @escaping (Swift.String, FlexCheckout.ProductType) -> Swift.Void = { _, _ in }, onEvent: @escaping (FlexCheckout.ModalEvent) -> Swift.Void = { _ in }, onOpen: @escaping (FlexCheckout.ProductType) -> Swift.Void = { _ in })
+  @_disfavoredOverload public init(interstitial: Swift.Bool = true, onClose: @escaping () -> Swift.Void = {}, onError: @escaping (Swift.String) -> Swift.Void = { _ in }, onEvent: @escaping (FlexCheckout.ModalEvent) -> Swift.Void = { _ in }, onOpen: @escaping () -> Swift.Void = {})
 }
 public struct SplitRentButtonConfig : Swift.Sendable, Swift.Equatable {
   public let styles: FlexCheckout.ButtonStyles?
@@ -94,8 +116,17 @@ public struct SplitRentButtonConfig : Swift.Sendable, Swift.Equatable {
   public init(styles: FlexCheckout.ButtonStyles? = nil, variant: FlexCheckout.SplitRentButtonVariant? = nil, radius: FlexCheckout.SplitRentButtonRadius? = nil, color: FlexCheckout.SplitRentButtonColor? = nil)
   public static func == (a: FlexCheckout.SplitRentButtonConfig, b: FlexCheckout.SplitRentButtonConfig) -> Swift.Bool
 }
+public struct SplitPaymentButtonConfig : Swift.Sendable, Swift.Equatable {
+  public let styles: FlexCheckout.ButtonStyles?
+  public let variant: FlexCheckout.SplitPaymentButtonVariant?
+  public let radius: FlexCheckout.SplitPaymentButtonRadius?
+  public let color: FlexCheckout.SplitPaymentButtonColor?
+  public init(styles: FlexCheckout.ButtonStyles? = nil, variant: FlexCheckout.SplitPaymentButtonVariant? = nil, radius: FlexCheckout.SplitPaymentButtonRadius? = nil, color: FlexCheckout.SplitPaymentButtonColor? = nil)
+  public static func == (a: FlexCheckout.SplitPaymentButtonConfig, b: FlexCheckout.SplitPaymentButtonConfig) -> Swift.Bool
+}
 public struct StatusCardConfig : Swift.Sendable, Swift.Equatable {
-  public init()
+  public let productType: FlexCheckout.ProductType?
+  public init(productType: FlexCheckout.ProductType? = nil)
   public static func == (a: FlexCheckout.StatusCardConfig, b: FlexCheckout.StatusCardConfig) -> Swift.Bool
 }
 public struct FlexDeveloperConfig : Swift.Sendable {
@@ -105,10 +136,15 @@ public struct FlexDeveloperConfig : Swift.Sendable {
 }
 public struct FlexConfig : Swift.Sendable {
   public let clientId: Swift.String
+  public let type: FlexCheckout.ProductType
   public let environment: FlexCheckout.FlexEnvironment
   public let customComponents: Swift.Bool
   public let developer: FlexCheckout.FlexDeveloperConfig?
-  public init(clientId: Swift.String, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool = false, developer: FlexCheckout.FlexDeveloperConfig? = nil)
+  public let clientIdByProductType: [FlexCheckout.ProductType : Swift.String]
+  public let logoUrl: Swift.String?
+  public init(clientId: Swift.String, type: FlexCheckout.ProductType = .rent, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool = false, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil)
+  public init(clientId ids: [FlexCheckout.ProductType : Swift.String], type: FlexCheckout.ProductType = .rent, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool = false, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil)
+  public func clientId(for productType: FlexCheckout.ProductType) -> Swift.String
 }
 @_spi(WrapperSDK) public enum FlexWrapperPlatform : Swift.String, Swift.Sendable {
   @_spi(WrapperSDK) case reactNative
@@ -142,7 +178,8 @@ public struct ModalEventData : Swift.Sendable {
 public struct ModalEvent : Swift.Sendable {
   public let type: FlexCheckout.ModalEventType
   public let data: FlexCheckout.ModalEventData
-  public init(type: FlexCheckout.ModalEventType, data: FlexCheckout.ModalEventData = ModalEventData())
+  public let productType: FlexCheckout.ProductType
+  public init(type: FlexCheckout.ModalEventType, data: FlexCheckout.ModalEventData = ModalEventData(), productType: FlexCheckout.ProductType = .rent)
 }
 @_hasMissingDesignatedInitializers final public class Flex {
   public static var instance: any FlexCheckout.FlexSDKProtocol {
@@ -178,13 +215,22 @@ extension FlexCheckout.FlexError : Foundation.LocalizedError {
 }
 public protocol FlexSDKProtocol : AnyObject {
   var state: FlexCheckout.FlexState { get }
+  @available(*, deprecated, message: "Flex.initialize(config:) configures the SDK. Do not call configure(_:).")
   func configure(_ config: FlexCheckout.FlexConfig)
   func checkout(_ config: FlexCheckout.CheckoutConfig)
   func closeCheckout()
   func loadToken(_ loader: @escaping () async throws -> Swift.String)
+  func loadToken(_ loader: @escaping () async throws -> Swift.String, productType: FlexCheckout.ProductType)
   func openCheckout()
+  func openCheckout(productType: FlexCheckout.ProductType?)
   func cleanup()
   func logImpression(data: [Swift.String : Any])
+  func logImpression(data: [Swift.String : Any], productType: FlexCheckout.ProductType?)
+}
+extension FlexCheckout.FlexSDKProtocol {
+  public func openCheckout(productType: FlexCheckout.ProductType?)
+  public func logImpression(data: [Swift.String : Any], productType: FlexCheckout.ProductType?)
+  public func loadToken(_ loader: @escaping () async throws -> Swift.String, productType: FlexCheckout.ProductType)
 }
 final public class FlexState {
   public init()
@@ -235,6 +281,9 @@ public enum ProductType : Swift.String, Swift.Sendable {
     get
   }
 }
+public typealias SplitPaymentButtonVariant = FlexCheckout.SplitRentButtonVariant
+public typealias SplitPaymentButtonRadius = FlexCheckout.SplitRentButtonRadius
+public typealias SplitPaymentButtonColor = FlexCheckout.SplitRentButtonColor
 public enum SplitRentButtonColor : Swift.String, Swift.Sendable {
   case purple
   case white
@@ -267,6 +316,8 @@ public enum SplitRentButtonVariant : Swift.String, Swift.Sendable {
 extension FlexCheckout.FlexEnvironment : Swift.Equatable {}
 extension FlexCheckout.FlexEnvironment : Swift.Hashable {}
 extension FlexCheckout.FlexEnvironment : Swift.RawRepresentable {}
+@available(iOS 13, *)
+extension FlexCheckout.FlexSplitPaymentButton : Swift.Sendable {}
 @available(iOS 13, *)
 extension FlexCheckout.FlexSplitRentButton : Swift.Sendable {}
 @available(iOS 13, *)

@@ -76,20 +76,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "WebKit",
-        "printedName": "WebKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -104,6 +90,13 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -113,6 +106,13 @@
         "kind": "Import",
         "name": "WebKit",
         "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "FlexCheckout"
       },
@@ -174,8 +174,78 @@
       },
       {
         "kind": "Import",
-        "name": "CoreText",
-        "printedName": "CoreText",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
         "declKind": "Import",
         "moduleName": "FlexCheckout"
       },
@@ -195,55 +265,6 @@
       },
       {
         "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "Foundation",
-        "printedName": "Foundation",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "FlexCheckout"
-      },
-      {
-        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -262,6 +283,523 @@
         "printedName": "CoreText",
         "declKind": "Import",
         "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FlexSplitPaymentButtonView",
+        "printedName": "FlexSplitPaymentButtonView",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexSplitPaymentButtonView",
+                "printedName": "FlexCheckout.FlexSplitPaymentButtonView",
+                "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SplitPaymentButtonConfig",
+                "printedName": "FlexCheckout.SplitPaymentButtonConfig",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A22SplitPaymentButtonViewC6configAcA0cdE6ConfigV_tcfc",
+            "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC6configAcA0cdE6ConfigV_tcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "didMoveToWindow",
+            "printedName": "didMoveToWindow()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView(im)didMoveToWindow",
+            "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC15didMoveToWindowyyF",
+            "moduleName": "FlexCheckout",
+            "overriding": true,
+            "objc_name": "didMoveToWindow",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "intrinsicContentSize",
+            "printedName": "intrinsicContentSize",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGSize",
+                "printedName": "CoreFoundation.CGSize",
+                "usr": "c:@S@CGSize"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView(py)intrinsicContentSize",
+            "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC20intrinsicContentSizeSo6CGSizeVvp",
+            "moduleName": "FlexCheckout",
+            "overriding": true,
+            "objc_name": "intrinsicContentSize",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGSize",
+                    "printedName": "CoreFoundation.CGSize",
+                    "usr": "c:@S@CGSize"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView(im)intrinsicContentSize",
+                "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC20intrinsicContentSizeSo6CGSizeVvg",
+                "moduleName": "FlexCheckout",
+                "overriding": true,
+                "objc_name": "intrinsicContentSize",
+                "declAttributes": [
+                  "Final",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "layoutSubviews",
+            "printedName": "layoutSubviews()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView(im)layoutSubviews",
+            "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC14layoutSubviewsyyF",
+            "moduleName": "FlexCheckout",
+            "overriding": true,
+            "objc_name": "layoutSubviews",
+            "declAttributes": [
+              "Final",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(frame:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexSplitPaymentButtonView",
+                "printedName": "FlexCheckout.FlexSplitPaymentButtonView",
+                "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView(im)initWithFrame:",
+            "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC5frameACSo6CGRectV_tcfc",
+            "moduleName": "FlexCheckout",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithFrame:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView",
+        "mangledName": "$s12FlexCheckout0A22SplitPaymentButtonViewC",
+        "moduleName": "FlexCheckout",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "Final",
+          "AccessControl",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIControl",
+        "hasMissingDesignatedInitializers": true,
+        "superclassNames": [
+          "UIKit.UIControl",
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FlexSplitPaymentButton",
+        "printedName": "FlexSplitPaymentButton",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(config:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexSplitPaymentButton",
+                "printedName": "FlexCheckout.FlexSplitPaymentButton",
+                "usr": "s:12FlexCheckout0A18SplitPaymentButtonV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SplitPaymentButtonConfig",
+                "printedName": "FlexCheckout.SplitPaymentButtonConfig",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A18SplitPaymentButtonV6configAcA0cdE6ConfigV_tcfc",
+            "mangledName": "$s12FlexCheckout0A18SplitPaymentButtonV6configAcA0cdE6ConfigV_tcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "makeUIView",
+            "printedName": "makeUIView(context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexSplitPaymentButtonView",
+                "printedName": "FlexCheckout.FlexSplitPaymentButtonView",
+                "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewRepresentableContext",
+                "printedName": "SwiftUI.UIViewRepresentableContext<FlexCheckout.FlexSplitPaymentButton>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexSplitPaymentButton",
+                    "printedName": "FlexCheckout.FlexSplitPaymentButton",
+                    "usr": "s:12FlexCheckout0A18SplitPaymentButtonV"
+                  }
+                ],
+                "usr": "s:7SwiftUI26UIViewRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A18SplitPaymentButtonV10makeUIView7contextAA0acdE4ViewC7SwiftUI0G20RepresentableContextVyACG_tF",
+            "mangledName": "$s12FlexCheckout0A18SplitPaymentButtonV10makeUIView7contextAA0acdE4ViewC7SwiftUI0G20RepresentableContextVyACG_tF",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "updateUIView",
+            "printedName": "updateUIView(_:context:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexSplitPaymentButtonView",
+                "printedName": "FlexCheckout.FlexSplitPaymentButtonView",
+                "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "UIViewRepresentableContext",
+                "printedName": "SwiftUI.UIViewRepresentableContext<FlexCheckout.FlexSplitPaymentButton>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexSplitPaymentButton",
+                    "printedName": "FlexCheckout.FlexSplitPaymentButton",
+                    "usr": "s:12FlexCheckout0A18SplitPaymentButtonV"
+                  }
+                ],
+                "usr": "s:7SwiftUI26UIViewRepresentableContextV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A18SplitPaymentButtonV12updateUIView_7contextyAA0acdE4ViewC_7SwiftUI0G20RepresentableContextVyACGtF",
+            "mangledName": "$s12FlexCheckout0A18SplitPaymentButtonV12updateUIView_7contextyAA0acdE4ViewC_7SwiftUI0G20RepresentableContextVyACGtF",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12FlexCheckout0A18SplitPaymentButtonV",
+        "mangledName": "$s12FlexCheckout0A18SplitPaymentButtonV",
+        "moduleName": "FlexCheckout",
+        "intro_iOS": "13",
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "Available",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UIViewRepresentable",
+            "printedName": "UIViewRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "UIViewType",
+                "printedName": "UIViewType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexSplitPaymentButtonView",
+                    "printedName": "FlexCheckout.FlexSplitPaymentButtonView",
+                    "usr": "c:@M@FlexCheckout@objc(cs)FlexSplitPaymentButtonView"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeWitness",
+                "name": "Coordinator",
+                "printedName": "Coordinator",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI19UIViewRepresentableP",
+            "mangledName": "$s7SwiftUI19UIViewRepresentableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "View",
+            "printedName": "View",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "Body",
+                "printedName": "Body",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Never",
+                    "printedName": "Swift.Never",
+                    "usr": "s:s5NeverO"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:7SwiftUI4ViewP",
+            "mangledName": "$s7SwiftUI4ViewP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
       },
       {
         "kind": "Import",
@@ -1709,6 +2247,20 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -1786,7 +2338,7 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "() -> ()",
+                "printedName": "(FlexCheckout.ProductType) -> ()",
                 "children": [
                   {
                     "kind": "TypeNominal",
@@ -1795,15 +2347,16 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
                   }
                 ]
               }
             ],
             "declKind": "Var",
-            "usr": "s:12FlexCheckout0B6ConfigV7onCloseyycvp",
-            "mangledName": "$s12FlexCheckout0B6ConfigV7onCloseyycvp",
+            "usr": "s:12FlexCheckout0B6ConfigV7onCloseyyAA11ProductTypeOcvp",
+            "mangledName": "$s12FlexCheckout0B6ConfigV7onCloseyyAA11ProductTypeOcvp",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "HasStorage",
@@ -1821,7 +2374,7 @@
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "() -> ()",
+                    "printedName": "(FlexCheckout.ProductType) -> ()",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -1830,15 +2383,16 @@
                       },
                       {
                         "kind": "TypeNominal",
-                        "name": "Void",
-                        "printedName": "()"
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
                       }
                     ]
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:12FlexCheckout0B6ConfigV7onCloseyycvg",
-                "mangledName": "$s12FlexCheckout0B6ConfigV7onCloseyycvg",
+                "usr": "s:12FlexCheckout0B6ConfigV7onCloseyyAA11ProductTypeOcvg",
+                "mangledName": "$s12FlexCheckout0B6ConfigV7onCloseyyAA11ProductTypeOcvg",
                 "moduleName": "FlexCheckout",
                 "implicit": true,
                 "accessorKind": "get"
@@ -1853,7 +2407,7 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "(Swift.String) -> ()",
+                "printedName": "(Swift.String, FlexCheckout.ProductType) -> ()",
                 "children": [
                   {
                     "kind": "TypeNominal",
@@ -1862,16 +2416,29 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "String",
-                    "printedName": "Swift.String",
-                    "usr": "s:SS"
+                    "name": "Tuple",
+                    "printedName": "(Swift.String, FlexCheckout.ProductType)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
+                      }
+                    ]
                   }
                 ]
               }
             ],
             "declKind": "Var",
-            "usr": "s:12FlexCheckout0B6ConfigV7onErroryySScvp",
-            "mangledName": "$s12FlexCheckout0B6ConfigV7onErroryySScvp",
+            "usr": "s:12FlexCheckout0B6ConfigV7onErroryySS_AA11ProductTypeOtcvp",
+            "mangledName": "$s12FlexCheckout0B6ConfigV7onErroryySS_AA11ProductTypeOtcvp",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "HasStorage",
@@ -1889,7 +2456,7 @@
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "(Swift.String) -> ()",
+                    "printedName": "(Swift.String, FlexCheckout.ProductType) -> ()",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -1898,16 +2465,29 @@
                       },
                       {
                         "kind": "TypeNominal",
-                        "name": "String",
-                        "printedName": "Swift.String",
-                        "usr": "s:SS"
+                        "name": "Tuple",
+                        "printedName": "(Swift.String, FlexCheckout.ProductType)",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ProductType",
+                            "printedName": "FlexCheckout.ProductType",
+                            "usr": "s:12FlexCheckout11ProductTypeO"
+                          }
+                        ]
                       }
                     ]
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:12FlexCheckout0B6ConfigV7onErroryySScvg",
-                "mangledName": "$s12FlexCheckout0B6ConfigV7onErroryySScvg",
+                "usr": "s:12FlexCheckout0B6ConfigV7onErroryySS_AA11ProductTypeOtcvg",
+                "mangledName": "$s12FlexCheckout0B6ConfigV7onErroryySS_AA11ProductTypeOtcvg",
                 "moduleName": "FlexCheckout",
                 "implicit": true,
                 "accessorKind": "get"
@@ -1991,7 +2571,7 @@
               {
                 "kind": "TypeFunc",
                 "name": "Function",
-                "printedName": "() -> ()",
+                "printedName": "(FlexCheckout.ProductType) -> ()",
                 "children": [
                   {
                     "kind": "TypeNominal",
@@ -2000,15 +2580,16 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Void",
-                    "printedName": "()"
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
                   }
                 ]
               }
             ],
             "declKind": "Var",
-            "usr": "s:12FlexCheckout0B6ConfigV6onOpenyycvp",
-            "mangledName": "$s12FlexCheckout0B6ConfigV6onOpenyycvp",
+            "usr": "s:12FlexCheckout0B6ConfigV6onOpenyyAA11ProductTypeOcvp",
+            "mangledName": "$s12FlexCheckout0B6ConfigV6onOpenyyAA11ProductTypeOcvp",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "HasStorage",
@@ -2026,7 +2607,7 @@
                   {
                     "kind": "TypeFunc",
                     "name": "Function",
-                    "printedName": "() -> ()",
+                    "printedName": "(FlexCheckout.ProductType) -> ()",
                     "children": [
                       {
                         "kind": "TypeNominal",
@@ -2035,20 +2616,138 @@
                       },
                       {
                         "kind": "TypeNominal",
-                        "name": "Void",
-                        "printedName": "()"
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
                       }
                     ]
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:12FlexCheckout0B6ConfigV6onOpenyycvg",
-                "mangledName": "$s12FlexCheckout0B6ConfigV6onOpenyycvg",
+                "usr": "s:12FlexCheckout0B6ConfigV6onOpenyyAA11ProductTypeOcvg",
+                "mangledName": "$s12FlexCheckout0B6ConfigV6onOpenyyAA11ProductTypeOcvg",
                 "moduleName": "FlexCheckout",
                 "implicit": true,
                 "accessorKind": "get"
               }
             ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(interstitial:onClose:onError:onEvent:onOpen:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CheckoutConfig",
+                "printedName": "FlexCheckout.CheckoutConfig",
+                "usr": "s:12FlexCheckout0B6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FlexCheckout.ProductType) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.String, FlexCheckout.ProductType) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Tuple",
+                    "printedName": "(Swift.String, FlexCheckout.ProductType)",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
+                      }
+                    ]
+                  }
+                ],
+                "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FlexCheckout.ModalEvent) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ModalEvent",
+                    "printedName": "FlexCheckout.ModalEvent",
+                    "usr": "s:12FlexCheckout10ModalEventV"
+                  }
+                ],
+                "hasDefaultArg": true
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(FlexCheckout.ProductType) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0B6ConfigV12interstitial7onClose0E5Error0E5Event0E4OpenACSb_yAA11ProductTypeOcySS_AJtcyAA05ModalH0VcyAJctcfc",
+            "mangledName": "$s12FlexCheckout0B6ConfigV12interstitial7onClose0E5Error0E5Event0E4OpenACSb_yAA11ProductTypeOcySS_AJtcyAA05ModalH0VcyAJctcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
           },
           {
             "kind": "Constructor",
@@ -2148,7 +2847,9 @@
             "mangledName": "$s12FlexCheckout0B6ConfigV12interstitial7onClose0E5Error0E5Event0E4OpenACSb_yycySScyAA05ModalH0Vcyyctcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "DisfavoredOverload",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
           }
@@ -2596,24 +3297,509 @@
       },
       {
         "kind": "TypeDecl",
+        "name": "SplitPaymentButtonConfig",
+        "printedName": "SplitPaymentButtonConfig",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "styles",
+            "printedName": "styles",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ButtonStyles?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ButtonStyles",
+                    "printedName": "FlexCheckout.ButtonStyles",
+                    "usr": "s:12FlexCheckout12ButtonStylesV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV6stylesAA0E6StylesVSgvp",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV6stylesAA0E6StylesVSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.ButtonStyles?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ButtonStyles",
+                        "printedName": "FlexCheckout.ButtonStyles",
+                        "usr": "s:12FlexCheckout12ButtonStylesV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV6stylesAA0E6StylesVSgvg",
+                "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV6stylesAA0E6StylesVSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "variant",
+            "printedName": "variant",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonVariant?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonVariant",
+                    "printedName": "FlexCheckout.SplitRentButtonVariant",
+                    "usr": "s:12FlexCheckout22SplitRentButtonVariantO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV7variantAA0c4RentE7VariantOSgvp",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV7variantAA0c4RentE7VariantOSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.SplitRentButtonVariant?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SplitRentButtonVariant",
+                        "printedName": "FlexCheckout.SplitRentButtonVariant",
+                        "usr": "s:12FlexCheckout22SplitRentButtonVariantO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV7variantAA0c4RentE7VariantOSgvg",
+                "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV7variantAA0c4RentE7VariantOSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "radius",
+            "printedName": "radius",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonRadius?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonRadius",
+                    "printedName": "FlexCheckout.SplitRentButtonRadius",
+                    "usr": "s:12FlexCheckout21SplitRentButtonRadiusO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV6radiusAA0c4RentE6RadiusOSgvp",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV6radiusAA0c4RentE6RadiusOSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.SplitRentButtonRadius?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SplitRentButtonRadius",
+                        "printedName": "FlexCheckout.SplitRentButtonRadius",
+                        "usr": "s:12FlexCheckout21SplitRentButtonRadiusO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV6radiusAA0c4RentE6RadiusOSgvg",
+                "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV6radiusAA0c4RentE6RadiusOSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "color",
+            "printedName": "color",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonColor",
+                    "printedName": "FlexCheckout.SplitRentButtonColor",
+                    "usr": "s:12FlexCheckout20SplitRentButtonColorO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV5colorAA0c4RentE5ColorOSgvp",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV5colorAA0c4RentE5ColorOSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.SplitRentButtonColor?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "SplitRentButtonColor",
+                        "printedName": "FlexCheckout.SplitRentButtonColor",
+                        "usr": "s:12FlexCheckout20SplitRentButtonColorO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV5colorAA0c4RentE5ColorOSgvg",
+                "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV5colorAA0c4RentE5ColorOSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(styles:variant:radius:color:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "SplitPaymentButtonConfig",
+                "printedName": "FlexCheckout.SplitPaymentButtonConfig",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ButtonStyles?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ButtonStyles",
+                    "printedName": "FlexCheckout.ButtonStyles",
+                    "usr": "s:12FlexCheckout12ButtonStylesV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonVariant?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonVariant",
+                    "printedName": "FlexCheckout.SplitRentButtonVariant",
+                    "usr": "s:12FlexCheckout22SplitRentButtonVariantO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonRadius?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonRadius",
+                    "printedName": "FlexCheckout.SplitRentButtonRadius",
+                    "usr": "s:12FlexCheckout21SplitRentButtonRadiusO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.SplitRentButtonColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "SplitRentButtonColor",
+                    "printedName": "FlexCheckout.SplitRentButtonColor",
+                    "usr": "s:12FlexCheckout20SplitRentButtonColorO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV6styles7variant6radius5colorAcA0E6StylesVSg_AA0c4RentE7VariantOSgAA0clE6RadiusOSgAA0clE5ColorOSgtcfc",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV6styles7variant6radius5colorAcA0E6StylesVSg_AA0c4RentE7VariantOSgAA0clE6RadiusOSgAA0clE5ColorOSgtcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SplitPaymentButtonConfig",
+                "printedName": "FlexCheckout.SplitPaymentButtonConfig",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "SplitPaymentButtonConfig",
+                "printedName": "FlexCheckout.SplitPaymentButtonConfig",
+                "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV2eeoiySbAC_ACtFZ",
+            "moduleName": "FlexCheckout",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12FlexCheckout24SplitPaymentButtonConfigV",
+        "mangledName": "$s12FlexCheckout24SplitPaymentButtonConfigV",
+        "moduleName": "FlexCheckout",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
         "name": "StatusCardConfig",
         "printedName": "StatusCardConfig",
         "children": [
           {
+            "kind": "Var",
+            "name": "productType",
+            "printedName": "productType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout16StatusCardConfigV11productTypeAA07ProductG0OSgvp",
+            "mangledName": "$s12FlexCheckout16StatusCardConfigV11productTypeAA07ProductG0OSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.ProductType?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout16StatusCardConfigV11productTypeAA07ProductG0OSgvg",
+                "mangledName": "$s12FlexCheckout16StatusCardConfigV11productTypeAA07ProductG0OSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init()",
+            "printedName": "init(productType:)",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "StatusCardConfig",
                 "printedName": "FlexCheckout.StatusCardConfig",
                 "usr": "s:12FlexCheckout16StatusCardConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout16StatusCardConfigVACycfc",
-            "mangledName": "$s12FlexCheckout16StatusCardConfigVACycfc",
+            "usr": "s:12FlexCheckout16StatusCardConfigV11productTypeAcA07ProductG0OSg_tcfc",
+            "mangledName": "$s12FlexCheckout16StatusCardConfigV11productTypeAcA07ProductG0OSg_tcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl"
@@ -2928,6 +4114,51 @@
           },
           {
             "kind": "Var",
+            "name": "type",
+            "printedName": "type",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A6ConfigV4typeAA11ProductTypeOvp",
+            "mangledName": "$s12FlexCheckout0A6ConfigV4typeAA11ProductTypeOvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A6ConfigV4typeAA11ProductTypeOvg",
+                "mangledName": "$s12FlexCheckout0A6ConfigV4typeAA11ProductTypeOvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "environment",
             "printedName": "environment",
             "children": [
@@ -3078,9 +4309,143 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "clientIdByProductType",
+            "printedName": "clientIdByProductType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[FlexCheckout.ProductType : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A6ConfigV21clientIdByProductTypeSDyAA0gH0OSSGvp",
+            "mangledName": "$s12FlexCheckout0A6ConfigV21clientIdByProductTypeSDyAA0gH0OSSGvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Dictionary",
+                    "printedName": "[FlexCheckout.ProductType : Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ProductType",
+                        "printedName": "FlexCheckout.ProductType",
+                        "usr": "s:12FlexCheckout11ProductTypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:SD"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A6ConfigV21clientIdByProductTypeSDyAA0gH0OSSGvg",
+                "mangledName": "$s12FlexCheckout0A6ConfigV21clientIdByProductTypeSDyAA0gH0OSSGvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "logoUrl",
+            "printedName": "logoUrl",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A6ConfigV7logoUrlSSSgvp",
+            "mangledName": "$s12FlexCheckout0A6ConfigV7logoUrlSSSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A6ConfigV7logoUrlSSSgvg",
+                "mangledName": "$s12FlexCheckout0A6ConfigV7logoUrlSSSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(clientId:environment:customComponents:developer:)",
+            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -3093,6 +4458,13 @@
                 "name": "String",
                 "printedName": "Swift.String",
                 "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout11ProductTypeO"
               },
               {
                 "kind": "TypeNominal",
@@ -3122,16 +4494,153 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout0A6ConfigV8clientId11environment16customComponents9developerACSS_AA0A11EnvironmentOSbAA0a9DeveloperC0VSgtcfc",
-            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId11environment16customComponents9developerACSS_AA0A11EnvironmentOSbAA0a9DeveloperC0VSgtcfc",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
-              "AccessControl"
+              "AccessControl",
+              "RawDocComment"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexConfig",
+                "printedName": "FlexCheckout.FlexConfig",
+                "usr": "s:12FlexCheckout0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[FlexCheckout.ProductType : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexEnvironment",
+                "printedName": "FlexCheckout.FlexEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexDeveloperConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexDeveloperConfig",
+                    "printedName": "FlexCheckout.FlexDeveloperConfig",
+                    "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AkA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AkA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "clientId",
+            "printedName": "clientId(for:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId3forSSAA11ProductTypeO_tF",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId3forSSAA11ProductTypeO_tF",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Struct",
@@ -4163,9 +5672,54 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "productType",
+            "printedName": "productType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout10ModalEventV11productTypeAA07ProductF0Ovp",
+            "mangledName": "$s12FlexCheckout10ModalEventV11productTypeAA07ProductF0Ovp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout10ModalEventV11productTypeAA07ProductF0Ovg",
+                "mangledName": "$s12FlexCheckout10ModalEventV11productTypeAA07ProductF0Ovg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(type:data:)",
+            "printedName": "init(type:data:productType:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4185,11 +5739,18 @@
                 "printedName": "FlexCheckout.ModalEventData",
                 "hasDefaultArg": true,
                 "usr": "s:12FlexCheckout14ModalEventDataV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout11ProductTypeO"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout10ModalEventV4type4dataAcA0cD4TypeO_AA0cD4DataVtcfc",
-            "mangledName": "$s12FlexCheckout10ModalEventV4type4dataAcA0cD4TypeO_AA0cD4DataVtcfc",
+            "usr": "s:12FlexCheckout10ModalEventV4type4data11productTypeAcA0cdH0O_AA0cD4DataVAA07ProductH0Otcfc",
+            "mangledName": "$s12FlexCheckout10ModalEventV4type4data11productTypeAcA0cdH0O_AA0cD4DataVAA07ProductH0Otcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl"
@@ -5101,8 +6662,10 @@
             "moduleName": "FlexCheckout",
             "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
             "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "deprecated": true,
             "protocolReq": true,
             "declAttributes": [
+              "Available",
               "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
@@ -5206,6 +6769,54 @@
           },
           {
             "kind": "Function",
+            "name": "loadToken",
+            "printedName": "loadToken(_:productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() async throws -> Swift.String",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolP9loadToken_11productTypeySSyYaKc_AA07ProductG0OtF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolP9loadToken_11productTypeySSyYaKc_AA07ProductG0OtF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "openCheckout",
             "printedName": "openCheckout()",
             "children": [
@@ -5218,6 +6829,44 @@
             "declKind": "Func",
             "usr": "s:12FlexCheckout0A11SDKProtocolP04openB0yyF",
             "mangledName": "$s12FlexCheckout0A11SDKProtocolP04openB0yyF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openCheckout",
+            "printedName": "openCheckout(productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolP04openB011productTypeyAA07ProductF0OSg_tF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolP04openB011productTypeyAA07ProductF0OSg_tF",
             "moduleName": "FlexCheckout",
             "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
             "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
@@ -5293,6 +6942,203 @@
               "RawDocComment"
             ],
             "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "logImpression",
+            "printedName": "logImpression(data:productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolP13logImpression4data11productTypeySDySSypG_AA07ProductH0OSgtF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolP13logImpression4data11productTypeySDySSypG_AA07ProductH0OSgtF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "openCheckout",
+            "printedName": "openCheckout(productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolPAAE04openB011productTypeyAA07ProductF0OSg_tF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolPAAE04openB011productTypeyAA07ProductF0OSg_tF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "logImpression",
+            "printedName": "logImpression(data:productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[Swift.String : Any]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProtocolComposition",
+                    "printedName": "Any"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolPAAE13logImpression4data11productTypeySDySSypG_AA07ProductH0OSgtF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolPAAE13logImpression4data11productTypeySDySSypG_AA07ProductH0OSgtF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "loadToken",
+            "printedName": "loadToken(_:productType:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() async throws -> Swift.String",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ]
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ProductType",
+                "printedName": "FlexCheckout.ProductType",
+                "usr": "s:12FlexCheckout11ProductTypeO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12FlexCheckout0A11SDKProtocolPAAE9loadToken_11productTypeySSyYaKc_AA07ProductG0OtF",
+            "mangledName": "$s12FlexCheckout0A11SDKProtocolPAAE9loadToken_11productTypeySSyYaKc_AA07ProductG0OtF",
+            "moduleName": "FlexCheckout",
+            "genericSig": "<τ_0_0 where τ_0_0 : FlexCheckout.FlexSDKProtocol>",
+            "sugared_genericSig": "<Self where Self : FlexCheckout.FlexSDKProtocol>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
         ],
@@ -6612,6 +8458,13 @@
         "moduleName": "FlexCheckout"
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
         "kind": "TypeDecl",
         "name": "SplitRentButtonColor",
         "printedName": "SplitRentButtonColor",
@@ -7488,70 +9341,91 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 431,
+      "offset": 433,
+      "length": 27,
+      "value": "\"embed_payment_button_load\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 500,
+      "length": 28,
+      "value": "\"embed_payment_button_click\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
+      "kind": "StringLiteral",
+      "offset": 565,
       "length": 25,
       "value": "\"embed_kill_switch_modal\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 500,
+      "offset": 634,
       "length": 32,
       "value": "\"embed_interstitial_button_load\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 577,
+      "offset": 711,
       "length": 33,
       "value": "\"embed_interstitial_button_click\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 660,
+      "offset": 794,
       "length": 39,
       "value": "\"embed_interstitial_close_button_click\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 731,
+      "offset": 865,
       "length": 19,
       "value": "\"embed_status_load\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 789,
+      "offset": 923,
       "length": 27,
       "value": "\"embed_status_button_click\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 856,
+      "offset": 990,
       "length": 28,
       "value": "\"sdk_partner_impression_log\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 950,
+      "offset": 1084,
       "length": 12,
       "value": "\"deviceType\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsEvents.swift",
       "kind": "StringLiteral",
-      "offset": 984,
+      "offset": 1118,
       "length": 13,
       "value": "\"widgetPmcId\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsTracker.swift",
       "kind": "BooleanLiteral",
-      "offset": 272,
+      "offset": 580,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/AnalyticsTracker.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1621,
       "length": 5,
       "value": "false"
     },
@@ -7587,13 +9461,20 @@
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/FeatureFlags.swift",
       "kind": "StringLiteral",
       "offset": 224,
+      "length": 31,
+      "value": "\"checkout-split-payment-button\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/FeatureFlags.swift",
+      "kind": "StringLiteral",
+      "offset": 300,
       "length": 30,
       "value": "\"checkout-interstitial-screen\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/FeatureFlags.swift",
       "kind": "StringLiteral",
-      "offset": 296,
+      "offset": 372,
       "length": 27,
       "value": "\"checkout-onboarding-flows\""
     },
@@ -7606,45 +9487,52 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
-      "kind": "BooleanLiteral",
-      "offset": 649,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
-      "kind": "BooleanLiteral",
-      "offset": 686,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
       "kind": "Dictionary",
-      "offset": 850,
+      "offset": 686,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
-      "kind": "Array",
-      "offset": 948,
-      "length": 2,
+      "kind": "BooleanLiteral",
+      "offset": 707,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
+      "kind": "BooleanLiteral",
+      "offset": 735,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 839,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
+      "kind": "Dictionary",
+      "offset": 1009,
+      "length": 3,
       "value": "[]"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/CheckoutCoordinator.swift",
-      "kind": "BooleanLiteral",
-      "offset": 431,
-      "length": 5,
-      "value": "false"
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1042,
+      "length": 1,
+      "value": "0"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/CheckoutCoordinator.swift",
-      "kind": "BooleanLiteral",
-      "offset": 9730,
-      "length": 5,
-      "value": "false"
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/LaunchDarklyClient.swift",
+      "kind": "Array",
+      "offset": 1858,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/CheckoutURLBuilder.swift",
@@ -7675,16 +9563,44 @@
       "value": "\"\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/DocumentLoad.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1004,
+      "length": 1,
+      "value": "8"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/DocumentLoad.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1037,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/DocumentLoad.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1076,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/DocumentLoad.swift",
+      "kind": "Array",
+      "offset": 1177,
+      "length": 2,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHost.swift",
       "kind": "BooleanLiteral",
-      "offset": 1346,
+      "offset": 1778,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHost.swift",
       "kind": "BooleanLiteral",
-      "offset": 1528,
+      "offset": 1960,
       "length": 5,
       "value": "false"
     },
@@ -7698,476 +9614,469 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2115,
+      "offset": 2254,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2152,
+      "offset": 2291,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2190,
+      "offset": 2329,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2225,
+      "offset": 2364,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2672,
+      "offset": 2937,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
-      "kind": "StringLiteral",
-      "offset": 2743,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "BooleanLiteral",
-      "offset": 2779,
+      "offset": 3471,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 3133,
+      "offset": 3825,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 3918,
+      "offset": 4610,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 3987,
+      "offset": 4679,
       "length": 3,
       "value": "247"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 3993,
+      "offset": 4685,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4005,
+      "offset": 4697,
       "length": 3,
       "value": "247"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4011,
+      "offset": 4703,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4022,
+      "offset": 4714,
       "length": 3,
       "value": "247"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4028,
+      "offset": 4720,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4040,
+      "offset": 4732,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4086,
+      "offset": 4778,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4091,
+      "offset": 4783,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4103,
+      "offset": 4795,
       "length": 1,
       "value": "9"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4107,
+      "offset": 4799,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4118,
+      "offset": 4810,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4123,
+      "offset": 4815,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4135,
+      "offset": 4827,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4180,
+      "offset": 4872,
       "length": 2,
       "value": "44"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4185,
+      "offset": 4877,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4197,
+      "offset": 4889,
       "length": 2,
       "value": "25"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4202,
+      "offset": 4894,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4213,
+      "offset": 4905,
       "length": 2,
       "value": "77"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4218,
+      "offset": 4910,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4230,
+      "offset": 4922,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4276,
+      "offset": 4968,
       "length": 3,
       "value": "106"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4282,
+      "offset": 4974,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4294,
+      "offset": 4986,
       "length": 2,
       "value": "61"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4299,
+      "offset": 4991,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4310,
+      "offset": 5002,
       "length": 3,
       "value": "184"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4316,
+      "offset": 5008,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4328,
+      "offset": 5020,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4375,
+      "offset": 5067,
       "length": 2,
       "value": "26"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4380,
+      "offset": 5072,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4392,
+      "offset": 5084,
       "length": 2,
       "value": "26"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4397,
+      "offset": 5089,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4408,
+      "offset": 5100,
       "length": 2,
       "value": "46"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4413,
+      "offset": 5105,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4425,
+      "offset": 5117,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4468,
+      "offset": 5160,
       "length": 2,
       "value": "85"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4473,
+      "offset": 5165,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4485,
+      "offset": 5177,
       "length": 2,
       "value": "85"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4490,
+      "offset": 5182,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4501,
+      "offset": 5193,
       "length": 2,
       "value": "85"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4506,
+      "offset": 5198,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 4518,
+      "offset": 5210,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 35578,
+      "offset": 36621,
       "length": 30,
       "value": "\"https:\/\/getflex.com\/privacy\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 35651,
+      "offset": 36694,
       "length": 37,
       "value": "\"https:\/\/getflex.com\/privacy-notice\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 35726,
+      "offset": 36769,
       "length": 22,
       "value": "\"https:\/\/getflex.com\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45883,
+      "offset": 47256,
       "length": 3,
       "value": "106"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45889,
+      "offset": 47262,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45901,
+      "offset": 47274,
       "length": 2,
       "value": "61"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45906,
+      "offset": 47279,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45917,
+      "offset": 47290,
       "length": 3,
       "value": "184"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45923,
+      "offset": 47296,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45935,
+      "offset": 47308,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 45995,
+      "offset": 47368,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46001,
+      "offset": 47374,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46013,
+      "offset": 47386,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46019,
+      "offset": 47392,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46030,
+      "offset": 47403,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46036,
+      "offset": 47409,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 46048,
+      "offset": 47421,
       "length": 1,
       "value": "1"
     },
@@ -8214,482 +10123,6 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 325,
-      "length": 2,
-      "value": "\"\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 365,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 446,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 492,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 778,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 821,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 865,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 906,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 1042,
-      "length": 30,
-      "value": "\"https:\/\/getflex.com\/privacy\/\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 1119,
-      "length": 37,
-      "value": "\"https:\/\/getflex.com\/privacy-notice\/\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "StringLiteral",
-      "offset": 1198,
-      "length": 22,
-      "value": "\"https:\/\/getflex.com\/\""
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1688,
-      "length": 3,
-      "value": "247"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1694,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1706,
-      "length": 3,
-      "value": "247"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1712,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1723,
-      "length": 3,
-      "value": "247"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1729,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1741,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1787,
-      "length": 2,
-      "value": "15"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1792,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1804,
-      "length": 1,
-      "value": "9"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1808,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1819,
-      "length": 2,
-      "value": "18"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1824,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1836,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1881,
-      "length": 2,
-      "value": "44"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1886,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1898,
-      "length": 2,
-      "value": "25"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1903,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1914,
-      "length": 2,
-      "value": "77"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1919,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1931,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1977,
-      "length": 3,
-      "value": "106"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1983,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1995,
-      "length": 2,
-      "value": "61"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2000,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2011,
-      "length": 3,
-      "value": "184"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2017,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2029,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2076,
-      "length": 2,
-      "value": "26"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2081,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2093,
-      "length": 2,
-      "value": "26"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2098,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2109,
-      "length": 2,
-      "value": "46"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2114,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2126,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2169,
-      "length": 2,
-      "value": "85"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2174,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2186,
-      "length": 2,
-      "value": "85"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2191,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2202,
-      "length": 2,
-      "value": "85"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2207,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2219,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2267,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28882,
-      "length": 3,
-      "value": "106"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28888,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28900,
-      "length": 2,
-      "value": "61"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28905,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28916,
-      "length": 3,
-      "value": "184"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28922,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28934,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28981,
-      "length": 3,
-      "value": "229"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28987,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 28999,
-      "length": 3,
-      "value": "229"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 29005,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 29016,
-      "length": 3,
-      "value": "229"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 29022,
-      "length": 3,
-      "value": "255"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/InterstitialViewController.swift",
-      "kind": "IntegerLiteral",
-      "offset": 29034,
-      "length": 1,
-      "value": "1"
-    },
-    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/KillSwitchScreenContent.swift",
       "kind": "StringLiteral",
       "offset": 83,
@@ -8713,7 +10146,7 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/KillSwitchViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 328,
+      "offset": 473,
       "length": 5,
       "value": "false"
     },
@@ -9173,6 +10606,251 @@
       "value": "\"https:\/\/getflex.com\/privacy\/\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SessionOwnership.swift",
+      "kind": "IntegerLiteral",
+      "offset": 772,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 212,
+      "length": 17,
+      "value": "\"Split your bill\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 259,
+      "length": 11,
+      "value": "\"with Flex\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 301,
+      "length": 82,
+      "value": "\"Split your bill into smaller payments that fit your budget—and your life.\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 405,
+      "length": 15,
+      "value": "\"Split my bill\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 685,
+      "length": 25,
+      "value": "\"Pay in smaller amounts,\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 718,
+      "length": 18,
+      "value": "\"on your schedule\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 760,
+      "length": 20,
+      "value": "\"PaymentCircleStack\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 819,
+      "length": 16,
+      "value": "\"Keep more cash\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 843,
+      "length": 23,
+      "value": "\"for everyday expenses\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 878,
+      "length": 18,
+      "value": "\"PaymentBanknotes\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 922,
+      "length": 13,
+      "value": "\"Pay on time\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 943,
+      "length": 20,
+      "value": "\"without the stress\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 975,
+      "length": 17,
+      "value": "\"PaymentCalendar\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1297,
+      "length": 44,
+      "value": "\"By continuing, you agree to Flex’s \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1384,
+      "length": 16,
+      "value": "\"Privacy Policy\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1408,
+      "length": 30,
+      "value": "\"https:\/\/getflex.com\/privacy\/\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1470,
+      "length": 7,
+      "value": "\" and \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1520,
+      "length": 8,
+      "value": "\"Notice\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1536,
+      "length": 37,
+      "value": "\"https:\/\/getflex.com\/privacy-notice\/\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1618,
+      "length": 82,
+      "value": "\". Flex line of credit is issued by Lead Bank or Column N.A., Member FDIC. Visit \""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1743,
+      "length": 13,
+      "value": "\"getflex.com\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1764,
+      "length": 22,
+      "value": "\"https:\/\/getflex.com\/\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialContent.swift",
+      "kind": "StringLiteral",
+      "offset": 1818,
+      "length": 17,
+      "value": "\" for more info.\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "FloatLiteral",
+      "offset": 1266,
+      "length": 3,
+      "value": "0.5"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "Array",
+      "offset": 1312,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1366,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1445,
+      "length": 3,
+      "value": "247"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1451,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1463,
+      "length": 3,
+      "value": "247"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1469,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1480,
+      "length": 3,
+      "value": "247"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1486,
+      "length": 3,
+      "value": "255"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1498,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitPaymentInterstitialView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 19869,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
       "offset": 658,
@@ -9204,71 +10882,78 @@
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
       "offset": 979,
-      "length": 96,
-      "value": "\"amount advanced per draw, a monthly membership fee of $5.99, and a processing fee of 0.50% of \""
+      "length": 95,
+      "value": "\"amount advanced per draw, a monthly membership fee of $5.99, and a processing fee of 0.6% of \""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
-      "offset": 1090,
+      "offset": 1089,
       "length": 96,
       "value": "\"your total rent amount. Subject to credit approval. Flex loans and lines of credit are issued \""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
-      "offset": 1201,
+      "offset": 1200,
       "length": 44,
       "value": "\"by Lead Bank or Column N.A., Members FDIC.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
-      "offset": 1271,
+      "offset": 1270,
       "length": 27,
       "value": "\"Start splitting your rent\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
-      "offset": 1336,
+      "offset": 1335,
       "length": 65,
       "value": "\"Example: A $1,400 rent payment is split into two $700 payments \""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "StringLiteral",
-      "offset": 1416,
+      "offset": 1415,
       "length": 26,
       "value": "\"due on the 1st and 15th.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "FloatLiteral",
-      "offset": 2058,
+      "offset": 2057,
       "length": 3,
       "value": "0.5"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "BooleanLiteral",
-      "offset": 2197,
+      "offset": 2196,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "BooleanLiteral",
-      "offset": 2236,
+      "offset": 2235,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/SplitRentInterstitialV3View.swift",
       "kind": "IntegerLiteral",
-      "offset": 18366,
+      "offset": 18365,
       "length": 2,
       "value": "96"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/WebViewDebugAccess.swift",
+      "kind": "StringLiteral",
+      "offset": 1187,
+      "length": 13,
+      "value": "\"FlexConsole\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/AuraColors.swift",
@@ -9306,319 +10991,326 @@
       "value": "0xFFFFFF"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexFont.swift",
       "kind": "BooleanLiteral",
-      "offset": 735,
+      "offset": 133,
       "length": 5,
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
-      "kind": "BooleanLiteral",
-      "offset": 785,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3230,
-      "length": 1,
-      "value": "4"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
-      "kind": "IntegerLiteral",
-      "offset": 3234,
-      "length": 2,
-      "value": "26"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
-      "kind": "BooleanLiteral",
-      "offset": 14368,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexFont.swift",
       "kind": "StringLiteral",
-      "offset": 15025,
+      "offset": 790,
       "length": 12,
       "value": "\"FlexSansVF\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitPaymentButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 921,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitPaymentButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 971,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 745,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 795,
+      "length": 5,
+      "value": "false"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16056,
+      "offset": 6277,
       "length": 4,
       "value": "0x73"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16063,
+      "offset": 6284,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16077,
+      "offset": 6298,
       "length": 4,
       "value": "0x48"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16084,
+      "offset": 6305,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16097,
+      "offset": 6318,
       "length": 4,
       "value": "0xF6"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16104,
+      "offset": 6325,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16118,
+      "offset": 6339,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16249,
+      "offset": 6470,
       "length": 4,
       "value": "0x00"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16256,
+      "offset": 6477,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16270,
+      "offset": 6491,
       "length": 4,
       "value": "0x10"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16277,
+      "offset": 6498,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16290,
+      "offset": 6511,
       "length": 4,
       "value": "0x18"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16297,
+      "offset": 6518,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16311,
+      "offset": 6532,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16380,
+      "offset": 6601,
       "length": 4,
       "value": "0xE2"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16387,
+      "offset": 6608,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16401,
+      "offset": 6622,
       "length": 4,
       "value": "0xE4"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16408,
+      "offset": 6629,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16421,
+      "offset": 6642,
       "length": 4,
       "value": "0xE6"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16428,
+      "offset": 6649,
       "length": 5,
       "value": "255.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16442,
+      "offset": 6663,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16741,
+      "offset": 6962,
       "length": 4,
       "value": "46.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "FloatLiteral",
-      "offset": 16748,
+      "offset": 6969,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16839,
+      "offset": 7060,
       "length": 4,
       "value": "0x22"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16846,
+      "offset": 7067,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16858,
+      "offset": 7079,
       "length": 4,
       "value": "0x22"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16865,
+      "offset": 7086,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16876,
+      "offset": 7097,
       "length": 4,
       "value": "0x22"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16883,
+      "offset": 7104,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 16895,
+      "offset": 7116,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexSplitRentButton.swift",
       "kind": "IntegerLiteral",
-      "offset": 17782,
+      "offset": 8003,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "BooleanLiteral",
-      "offset": 534,
+      "offset": 760,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "BooleanLiteral",
-      "offset": 584,
+      "offset": 810,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 929,
+      "offset": 1155,
       "length": 2,
       "value": "-1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 1191,
+      "offset": 1417,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 3175,
+      "offset": 4727,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 3239,
+      "offset": 4791,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 3299,
+      "offset": 4851,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/FlexStatusCard.swift",
       "kind": "IntegerLiteral",
-      "offset": 3673,
+      "offset": 5225,
       "length": 1,
       "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/SplitPaymentButtonScreenContent.swift",
+      "kind": "StringLiteral",
+      "offset": 97,
+      "length": 15,
+      "value": "\"Split my bill\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Components\/SplitRentButtonScreenContent.swift",
@@ -9644,7 +11336,14 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/CheckoutConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 742,
+      "offset": 1100,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/CheckoutConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1867,
       "length": 4,
       "value": "true"
     },
@@ -9665,7 +11364,14 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 1342,
+      "offset": 2067,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2755,
       "length": 5,
       "value": "false"
     },
@@ -9730,7 +11436,7 @@
       "kind": "StringLiteral",
       "offset": 242,
       "length": 7,
-      "value": "\"1.7.0\""
+      "value": "\"1.8.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/FlexSDKConstants.swift",
@@ -9783,15 +11489,22 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/State\/FlexState.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1172,
-      "length": 5,
-      "value": "false"
+      "kind": "Dictionary",
+      "offset": 1228,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/State\/FlexState.swift",
+      "kind": "IntegerLiteral",
+      "offset": 2329,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/State\/FlexState.swift",
       "kind": "BooleanLiteral",
-      "offset": 1253,
+      "offset": 3054,
       "length": 5,
       "value": "false"
     },
@@ -9805,14 +11518,14 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Types\/InterstitialScreenFlag.swift",
       "kind": "StringLiteral",
-      "offset": 881,
+      "offset": 1045,
       "length": 17,
       "value": "\"quickOnboarding\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Types\/InterstitialScreenFlag.swift",
       "kind": "StringLiteral",
-      "offset": 924,
+      "offset": 1088,
       "length": 4,
       "value": "\"v3\""
     },
@@ -9836,6 +11549,48 @@
       "offset": 867,
       "length": 11,
       "value": "\"HeroSpill\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1032,
+      "length": 24,
+      "value": "\"PaymentArrowsRightLeft\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1198,
+      "length": 18,
+      "value": "\"PaymentBanknotes\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1356,
+      "length": 17,
+      "value": "\"PaymentCalendar\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1519,
+      "length": 20,
+      "value": "\"PaymentCircleStack\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1685,
+      "length": 20,
+      "value": "\"PaymentDefaultLogo\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/.build\/xcframework\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/FlexCheckout\/IntermediateBuildFilesPath\/FlexCheckout.build\/Release-iphoneos\/FlexCheckout.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 1853,
+      "length": 21,
+      "value": "\"PaymentFlexWordmark\""
     }
   ]
 }
