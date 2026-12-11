@@ -4461,10 +4461,18 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "ProductType",
-                "printedName": "FlexCheckout.ProductType",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
                 "hasDefaultArg": true,
-                "usr": "s:12FlexCheckout11ProductTypeO"
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -4512,8 +4520,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
-            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl",
@@ -4554,10 +4562,18 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "ProductType",
-                "printedName": "FlexCheckout.ProductType",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
                 "hasDefaultArg": true,
-                "usr": "s:12FlexCheckout11ProductTypeO"
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
@@ -4605,8 +4621,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AkA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
-            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AkA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl",
@@ -11364,14 +11380,14 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 2067,
+      "offset": 2084,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 2755,
+      "offset": 2764,
       "length": 5,
       "value": "false"
     },
@@ -11436,7 +11452,7 @@
       "kind": "StringLiteral",
       "offset": 242,
       "length": 7,
-      "value": "\"1.8.0\""
+      "value": "\"1.8.1\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/FlexSDKConstants.swift",
