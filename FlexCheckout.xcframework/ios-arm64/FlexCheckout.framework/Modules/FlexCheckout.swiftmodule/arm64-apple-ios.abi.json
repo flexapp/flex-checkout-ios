@@ -4383,6 +4383,67 @@
           },
           {
             "kind": "Var",
+            "name": "options",
+            "printedName": "options",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A6ConfigV7optionsAA0A7OptionsVSgvp",
+            "mangledName": "$s12FlexCheckout0A6ConfigV7optionsAA0A7OptionsVSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "FlexCheckout.FlexOptions?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "FlexOptions",
+                        "printedName": "FlexCheckout.FlexOptions",
+                        "usr": "s:12FlexCheckout0A7OptionsV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A6ConfigV7optionsAA0A7OptionsVSgvg",
+                "mangledName": "$s12FlexCheckout0A6ConfigV7optionsAA0A7OptionsVSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "logoUrl",
             "printedName": "logoUrl",
             "children": [
@@ -4445,7 +4506,87 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:)",
+            "printedName": "init(clientId:type:environment:developer:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexConfig",
+                "printedName": "FlexCheckout.FlexConfig",
+                "usr": "s:12FlexCheckout0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexEnvironment",
+                "printedName": "FlexCheckout.FlexEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexDeveloperConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexDeveloperConfig",
+                    "printedName": "FlexCheckout.FlexDeveloperConfig",
+                    "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment9developer7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOAA0a9DeveloperC0VSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment9developer7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOAA0a9DeveloperC0VSgAA0A7OptionsVSgtcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:options:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4485,7 +4626,6 @@
                 "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
-                "hasDefaultArg": true,
                 "usr": "s:Sb"
               },
               {
@@ -4517,11 +4657,218 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
-            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrl7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrl7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "moduleName": "FlexCheckout",
+            "deprecated": true,
+            "declAttributes": [
+              "AccessControl",
+              "DisfavoredOverload",
+              "Available"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(clientId:type:environment:developer:logoUrl:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexConfig",
+                "printedName": "FlexCheckout.FlexConfig",
+                "usr": "s:12FlexCheckout0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexEnvironment",
+                "printedName": "FlexCheckout.FlexEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexDeveloperConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexDeveloperConfig",
+                    "printedName": "FlexCheckout.FlexDeveloperConfig",
+                    "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment9developer7logoUrl7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment9developer7logoUrl7optionsACSS_AA11ProductTypeOSgAA0A11EnvironmentOAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "moduleName": "FlexCheckout",
+            "deprecated": true,
+            "declAttributes": [
+              "AccessControl",
+              "DisfavoredOverload",
+              "Available"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(clientId:type:environment:developer:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexConfig",
+                "printedName": "FlexCheckout.FlexConfig",
+                "usr": "s:12FlexCheckout0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[FlexCheckout.ProductType : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexEnvironment",
+                "printedName": "FlexCheckout.FlexEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexDeveloperConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexDeveloperConfig",
+                    "printedName": "FlexCheckout.FlexDeveloperConfig",
+                    "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment9developer7optionsACSDyAA11ProductTypeOSSG_AJSgAA0A11EnvironmentOAA0a9DeveloperC0VSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment9developer7optionsACSDyAA11ProductTypeOSSG_AJSgAA0A11EnvironmentOAA0a9DeveloperC0VSgAA0A7OptionsVSgtcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl",
@@ -4532,7 +4879,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:)",
+            "printedName": "init(clientId:type:environment:customComponents:developer:logoUrl:options:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -4586,7 +4933,6 @@
                 "kind": "TypeNominal",
                 "name": "Bool",
                 "printedName": "Swift.Bool",
-                "hasDefaultArg": true,
                 "usr": "s:Sb"
               },
               {
@@ -4618,15 +4964,142 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
-            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrlACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgtcfc",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrl7optionsACSDyAA11ProductTypeOSSG_ALSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment16customComponents9developer7logoUrl7optionsACSDyAA11ProductTypeOSSG_ALSgAA0A11EnvironmentOSbAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
             "moduleName": "FlexCheckout",
+            "deprecated": true,
             "declAttributes": [
               "AccessControl",
-              "RawDocComment"
+              "DisfavoredOverload",
+              "Available"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(clientId:type:environment:developer:logoUrl:options:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexConfig",
+                "printedName": "FlexCheckout.FlexConfig",
+                "usr": "s:12FlexCheckout0A6ConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Dictionary",
+                "printedName": "[FlexCheckout.ProductType : Swift.String]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:SD"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.ProductType?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ProductType",
+                    "printedName": "FlexCheckout.ProductType",
+                    "usr": "s:12FlexCheckout11ProductTypeO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "FlexEnvironment",
+                "printedName": "FlexCheckout.FlexEnvironment",
+                "hasDefaultArg": true,
+                "usr": "s:12FlexCheckout0A11EnvironmentO"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexDeveloperConfig?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexDeveloperConfig",
+                    "printedName": "FlexCheckout.FlexDeveloperConfig",
+                    "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "FlexCheckout.FlexOptions?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "FlexOptions",
+                    "printedName": "FlexCheckout.FlexOptions",
+                    "usr": "s:12FlexCheckout0A7OptionsV"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A6ConfigV8clientId4type11environment9developer7logoUrl7optionsACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "mangledName": "$s12FlexCheckout0A6ConfigV8clientId4type11environment9developer7logoUrl7optionsACSDyAA11ProductTypeOSSG_AKSgAA0A11EnvironmentOAA0a9DeveloperC0VSgSSSgAA0A7OptionsVSgtcfc",
+            "moduleName": "FlexCheckout",
+            "deprecated": true,
+            "declAttributes": [
+              "AccessControl",
+              "DisfavoredOverload",
+              "Available"
             ],
             "init_kind": "Designated"
           },
@@ -4662,6 +5135,231 @@
         "declKind": "Struct",
         "usr": "s:12FlexCheckout0A6ConfigV",
         "mangledName": "$s12FlexCheckout0A6ConfigV",
+        "moduleName": "FlexCheckout",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "FlexOptions",
+        "printedName": "FlexOptions",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "logoUrl",
+            "printedName": "logoUrl",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A7OptionsV7logoUrlSSSgvp",
+            "mangledName": "$s12FlexCheckout0A7OptionsV7logoUrlSSSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A7OptionsV7logoUrlSSSgvg",
+                "mangledName": "$s12FlexCheckout0A7OptionsV7logoUrlSSSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "customComponents",
+            "printedName": "customComponents",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A7OptionsV16customComponentsSbSgvp",
+            "mangledName": "$s12FlexCheckout0A7OptionsV16customComponentsSbSgvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Bool?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Bool",
+                        "printedName": "Swift.Bool",
+                        "usr": "s:Sb"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A7OptionsV16customComponentsSbSgvg",
+                "mangledName": "$s12FlexCheckout0A7OptionsV16customComponentsSbSgvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(logoUrl:customComponents:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexOptions",
+                "printedName": "FlexCheckout.FlexOptions",
+                "usr": "s:12FlexCheckout0A7OptionsV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Bool?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A7OptionsV7logoUrl16customComponentsACSSSg_SbSgtcfc",
+            "mangledName": "$s12FlexCheckout0A7OptionsV7logoUrl16customComponentsACSSSg_SbSgtcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12FlexCheckout0A7OptionsV",
+        "mangledName": "$s12FlexCheckout0A7OptionsV",
         "moduleName": "FlexCheckout",
         "declAttributes": [
           "AccessControl",
@@ -11378,20 +12076,6 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2084,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2764,
-      "length": 5,
-      "value": "false"
-    },
-    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexWrapperInfo.swift",
       "kind": "StringLiteral",
       "offset": 404,
@@ -11452,7 +12136,7 @@
       "kind": "StringLiteral",
       "offset": 242,
       "length": 7,
-      "value": "\"1.8.1\""
+      "value": "\"1.8.2\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/FlexSDKConstants.swift",

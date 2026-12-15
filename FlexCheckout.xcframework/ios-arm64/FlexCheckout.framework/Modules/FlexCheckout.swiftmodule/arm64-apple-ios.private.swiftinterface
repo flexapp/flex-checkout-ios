@@ -141,10 +141,24 @@ public struct FlexConfig : Swift.Sendable {
   public let customComponents: Swift.Bool
   public let developer: FlexCheckout.FlexDeveloperConfig?
   public let clientIdByProductType: [FlexCheckout.ProductType : Swift.String]
+  public let options: FlexCheckout.FlexOptions?
   public let logoUrl: Swift.String?
-  public init(clientId: Swift.String, type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool = false, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil)
-  public init(clientId ids: [FlexCheckout.ProductType : Swift.String], type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool = false, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil)
+  public init(clientId: Swift.String, type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, developer: FlexCheckout.FlexDeveloperConfig? = nil, options: FlexCheckout.FlexOptions? = nil)
+  @available(*, deprecated, message: "Pass customComponents and logoUrl in options: FlexOptions(...) instead.")
+  @_disfavoredOverload public init(clientId: Swift.String, type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil, options: FlexCheckout.FlexOptions? = nil)
+  @available(*, deprecated, message: "Pass logoUrl as options: FlexOptions(logoUrl:) instead.")
+  @_disfavoredOverload public init(clientId: Swift.String, type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String?, options: FlexCheckout.FlexOptions? = nil)
+  public init(clientId ids: [FlexCheckout.ProductType : Swift.String], type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, developer: FlexCheckout.FlexDeveloperConfig? = nil, options: FlexCheckout.FlexOptions? = nil)
+  @available(*, deprecated, message: "Pass customComponents and logoUrl in options: FlexOptions(...) instead.")
+  @_disfavoredOverload public init(clientId ids: [FlexCheckout.ProductType : Swift.String], type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, customComponents: Swift.Bool, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String? = nil, options: FlexCheckout.FlexOptions? = nil)
+  @available(*, deprecated, message: "Pass logoUrl as options: FlexOptions(logoUrl:) instead.")
+  @_disfavoredOverload public init(clientId ids: [FlexCheckout.ProductType : Swift.String], type: FlexCheckout.ProductType? = nil, environment: FlexCheckout.FlexEnvironment = .int, developer: FlexCheckout.FlexDeveloperConfig? = nil, logoUrl: Swift.String?, options: FlexCheckout.FlexOptions? = nil)
   public func clientId(for productType: FlexCheckout.ProductType) -> Swift.String
+}
+public struct FlexOptions : Swift.Sendable {
+  public let logoUrl: Swift.String?
+  public let customComponents: Swift.Bool?
+  public init(logoUrl: Swift.String? = nil, customComponents: Swift.Bool? = nil)
 }
 @_spi(WrapperSDK) public enum FlexWrapperPlatform : Swift.String, Swift.Sendable {
   @_spi(WrapperSDK) case reactNative
