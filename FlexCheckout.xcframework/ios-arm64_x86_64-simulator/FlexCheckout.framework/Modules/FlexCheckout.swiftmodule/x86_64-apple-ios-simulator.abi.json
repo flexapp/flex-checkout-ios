@@ -97,6 +97,13 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "FlexCheckout"
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -3988,6 +3995,51 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "remoteSandboxLogs",
+            "printedName": "remoteSandboxLogs",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12FlexCheckout0A15DeveloperConfigV17remoteSandboxLogsSbvp",
+            "mangledName": "$s12FlexCheckout0A15DeveloperConfigV17remoteSandboxLogsSbvp",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12FlexCheckout0A15DeveloperConfigV17remoteSandboxLogsSbvg",
+                "mangledName": "$s12FlexCheckout0A15DeveloperConfigV17remoteSandboxLogsSbvg",
+                "moduleName": "FlexCheckout",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(logs:e2e:)",
@@ -4016,6 +4068,47 @@
             "declKind": "Constructor",
             "usr": "s:12FlexCheckout0A15DeveloperConfigV4logs3e2eACSb_Sbtcfc",
             "mangledName": "$s12FlexCheckout0A15DeveloperConfigV4logs3e2eACSb_Sbtcfc",
+            "moduleName": "FlexCheckout",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(logs:e2e:remoteSandboxLogs:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "FlexDeveloperConfig",
+                "printedName": "FlexCheckout.FlexDeveloperConfig",
+                "usr": "s:12FlexCheckout0A15DeveloperConfigV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12FlexCheckout0A15DeveloperConfigV4logs3e2e17remoteSandboxLogsACSb_S2btcfc",
+            "mangledName": "$s12FlexCheckout0A15DeveloperConfigV4logs3e2e17remoteSandboxLogsACSb_S2btcfc",
             "moduleName": "FlexCheckout",
             "declAttributes": [
               "AccessControl"
@@ -10249,6 +10342,34 @@
       "value": "[]"
     },
     {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/RemoteLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 463,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/RemoteLogger.swift",
+      "kind": "Array",
+      "offset": 523,
+      "length": 84,
+      "value": "[\"stack\", \"name\", \"message\", \"code\", \"statusCode\", \"url\", \"component\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/RemoteLogger.swift",
+      "kind": "IntegerLiteral",
+      "offset": 683,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Analytics\/RemoteLogger.swift",
+      "kind": "Dictionary",
+      "offset": 2221,
+      "length": 3,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/CheckoutURLBuilder.swift",
       "kind": "StringLiteral",
       "offset": 82,
@@ -10307,14 +10428,14 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHost.swift",
       "kind": "BooleanLiteral",
-      "offset": 1778,
+      "offset": 1821,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHost.swift",
       "kind": "BooleanLiteral",
-      "offset": 1960,
+      "offset": 2003,
       "length": 5,
       "value": "false"
     },
@@ -10678,119 +10799,119 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 36621,
+      "offset": 36689,
       "length": 30,
       "value": "\"https:\/\/getflex.com\/privacy\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 36694,
+      "offset": 36762,
       "length": 37,
       "value": "\"https:\/\/getflex.com\/privacy-notice\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "StringLiteral",
-      "offset": 36769,
+      "offset": 36837,
       "length": 22,
       "value": "\"https:\/\/getflex.com\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47256,
+      "offset": 47597,
       "length": 3,
       "value": "106"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47262,
+      "offset": 47603,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47274,
+      "offset": 47615,
       "length": 2,
       "value": "61"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47279,
+      "offset": 47620,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47290,
+      "offset": 47631,
       "length": 3,
       "value": "184"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47296,
+      "offset": 47637,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47308,
+      "offset": 47649,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47368,
+      "offset": 47709,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47374,
+      "offset": 47715,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47386,
+      "offset": 47727,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47392,
+      "offset": 47733,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47403,
+      "offset": 47744,
       "length": 3,
       "value": "229"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47409,
+      "offset": 47750,
       "length": 3,
       "value": "255"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Checkout\/FlexCheckoutHostVC.swift",
       "kind": "IntegerLiteral",
-      "offset": 47421,
+      "offset": 47762,
       "length": 1,
       "value": "1"
     },
@@ -12064,14 +12185,28 @@
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 359,
+      "offset": 498,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
       "kind": "BooleanLiteral",
-      "offset": 378,
+      "offset": 517,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 649,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/Configuration\/FlexConfig.swift",
+      "kind": "BooleanLiteral",
+      "offset": 668,
       "length": 5,
       "value": "false"
     },
@@ -12136,7 +12271,7 @@
       "kind": "StringLiteral",
       "offset": 242,
       "length": 7,
-      "value": "\"1.8.2\""
+      "value": "\"1.9.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/flex-checkout-ios-core\/flex-checkout-ios-core\/FlexCheckout\/Sources\/FlexCheckout\/FlexSDKConstants.swift",

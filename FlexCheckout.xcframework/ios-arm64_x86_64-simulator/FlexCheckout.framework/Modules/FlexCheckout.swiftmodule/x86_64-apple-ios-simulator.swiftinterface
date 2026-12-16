@@ -132,7 +132,9 @@ public struct StatusCardConfig : Swift.Sendable, Swift.Equatable {
 public struct FlexDeveloperConfig : Swift.Sendable {
   public let logs: Swift.Bool
   public let e2e: Swift.Bool
+  public let remoteSandboxLogs: Swift.Bool
   public init(logs: Swift.Bool = false, e2e: Swift.Bool = false)
+  public init(logs: Swift.Bool = false, e2e: Swift.Bool = false, remoteSandboxLogs: Swift.Bool)
 }
 public struct FlexConfig : Swift.Sendable {
   public let clientId: Swift.String
